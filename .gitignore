@@ -1,0 +1,18 @@
+# Data (large, often license-restricted)
+data/images/
+data/labels/
+
+# Model weights
+models/
+*.pt
+
+# Training output
+runs/
+
+# Python / venv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ultralytics local config
+.config/Ultralytics/

@@ -1,0 +1,23 @@
+# Merged hazard detection dataset config
+# Class order below from  Liam's best.pt via model.names (Aug 2026).
+
+path: /home/aaran/hazard-detection/data
+train: images/train
+val: images/val
+
+names:
+  0: Farmbot
+  1: Fork
+  2: Grass sheer
+  3: Hoe
+  4: Hose
+  5: Rake
+  6: Shovel
+  7: Sickle
+  8: Water can
+  9: Extension cord
+  10: Pruning shears
+  11: Wheelbarrow
+  12: Plant tray
+  13: Ladder
+  14: Cart

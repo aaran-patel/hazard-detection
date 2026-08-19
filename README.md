@@ -42,3 +42,8 @@ original best.pt.
 <br>python3 -m venv ~/venvs/hazard-detect<br>
 <br>source ~/venvs/hazard-detect/bin/activate<br>
 <br>pip install -r requirements.txt<br>
+
+## Using this model
+The final trained weights are committed at `models/final/best.pt`.
+Load with: `from ultralytics import YOLO; model = YOLO("models/final/best.pt")`
+

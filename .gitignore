@@ -3,12 +3,8 @@ data/images/
 data/labels/
 
 # Model weights
-models/
-!models/final/
-!models/final/best.pt
-*.pt
-!models/final/best.pt
-
+models/baseline/
+models/*.pt
 # Training output
 runs/
 

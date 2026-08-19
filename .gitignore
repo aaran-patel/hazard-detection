@@ -4,7 +4,10 @@ data/labels/
 
 # Model weights
 models/
+!models/final/
+!models/final/best.pt
 *.pt
+!models/final/best.pt
 
 # Training output
 runs/
